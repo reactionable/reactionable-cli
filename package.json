@@ -60,7 +60,7 @@
 		"typescript": "^6.0.3"
 	},
 	"devDependencies": {
-		"@ts-dev-tools/core": "^1.14.3",
+		"@ts-dev-tools/core": "^1.14.4",
 		"@types/mock-fs": "^4.13.4",
 		"@types/parse-github-url": "^1.0.3",
 		"@types/prompts": "^2.4.9",
