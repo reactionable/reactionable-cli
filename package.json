@@ -60,16 +60,16 @@
 		"typescript": "^6.0.3"
 	},
 	"devDependencies": {
-		"@ts-dev-tools/core": "^1.14.3",
+		"@ts-dev-tools/core": "^1.14.4",
 		"@types/mock-fs": "^4.13.4",
 		"@types/parse-github-url": "^1.0.3",
 		"@types/prompts": "^2.4.9",
-		"@types/shelljs": "^0.10.0",
+		"@types/shelljs": "^0.10.1",
 		"@types/tmp": "^0.2.6",
 		"fs-extra": "^11.4.1",
 		"mock-fs": "^5.5.0",
 		"mock-spawn": "^0.2.6",
-		"rimraf": "^6.1.4",
+		"rimraf": "^6.1.5",
 		"tmp": "^0.2.7",
 		"typedoc": "^0.28.20"
 	},
